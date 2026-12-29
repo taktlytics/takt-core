@@ -1,5 +1,11 @@
 # @vskstudio/takt-core
 
+## 0.12.4
+
+### Patch Changes
+
+- Package metadata now names VSK, the company that publishes Takt, as author and copyright holder (previously "VSK Studio"). No code change.
+
 ## 0.12.3
 
 ### Patch Changes
